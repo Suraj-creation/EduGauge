@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="EduGauge project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Teacher’s instrument with a gauge and classroom tracking cards" width="220">
 </p>
 
 <h1 align="center">EduGauge</h1>
